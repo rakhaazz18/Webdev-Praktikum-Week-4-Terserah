@@ -27,3 +27,4 @@ $kelas2 = new Kelas("607", $mhs2);
 $kelas1->tampilkanKelas();
 $kelas2->tampilkanKelas();
 
+//laury channnnnnnnnnnnnnnnn
